@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HS Sentido FF v0.2</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b1020;color:#e5e7eb}
+    header{padding:22px;text-align:center;background:#020617;border-bottom:2px solid #22c55e}
+    header h1{margin:0;color:#22c55e;font-size:26px}
+    header p{margin:6px 0 0;color:#cbd5f5;font-size:14px}
+    .wrap{padding:18px;max-width:980px;margin:auto}
+    .controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+    select{flex:1;padding:12px;border-radius:12px;border:none;font-size:15px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .card{background:#020617;border-radius:16px;padding:16px;box-shadow:0 10px 30px rgba(34,197,94,.15)}
+    .card h2{margin:0 0 10px;color:#22c55e;font-size:18px}
+    ul{list-style:none;padding:0;margin:0}
+    li{padding:3px 0;font-size:14px}
+    .badge{display:inline-block;margin-top:8px;background:#22c55e;color:#020617;padding:6px 10px;border-radius:999px;font-weight:bold;font-size:12px}
+    footer{text-align:center;padding:16px;color:#94a3b8;border-top:1px solid #1e293b}
+  </style>
+</head>
+<body>
+<header>
+  <h1>🔥 HS Sentido FF</h1>
+  <p>v0.2 — Sensibilidade atualizada para TODOS os celulares</p>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <select id="brand" onchange="filter()">
+      <option value="all">🌍 Todos os modelos</option>
+      <option value="motorola">Motorola</option>
+      <option value="samsung">Samsung</option>
+      <option value="xiaomi">Xiaomi / Redmi / Poco</option>
+      <option value="realme">Realme / Oppo / Vivo</option>
+      <option value="infinix">Infinix / Tecno / Itel</option>
+      <option value="iphone">iPhone</option>
+    </select>
+  </div>
+
+  <div class="grid">
+    <div class="card motorola">
+      <h2>📱 Motorola (todos)</h2>
+      <ul>
+        <li>Geral: <strong>145</strong></li>
+        <li>Red Dot: <strong>135</strong></li>
+        <li>Mira 2x: <strong>125</strong></li>
+        <li>Mira 4x: <strong>115</strong></li>
+        <li>AWM: <strong>95</strong></li>
+        <li>Olhar Livre: <strong>130</strong></li>
+      </ul>
+      <p>DPI: 460–500</p>
+      <span class="badge">ESTÁVEL</span>
+    </div>
+
+    <div class="card samsung">
+      <h2>📱 Samsung (todos)</h2>
+      <ul>
+        <li>Geral: <strong>140</strong></li>
+        <li>Red Dot: <strong>130</strong></li>
+        <li>Mira 2x: <strong>120</strong></li>
+        <li>Mira 4x: <strong>110</strong></li>
+        <li>AWM: <strong>90</strong></li>
+        <li>Olhar Livre: <strong>125</strong></li>
+      </ul>
+      <p>DPI: 440–480</p>
+      <span class="badge">BALANCEADA</span>
+    </div>
+
+    <div class="card xiaomi">
+      <h2>📱 Xiaomi / Redmi / Poco</h2>
+      <ul>
+        <li>Geral: <strong>150</strong></li>
+        <li>Red Dot: <strong>140</strong></li>
+        <li>Mira 2x: <strong>130</strong></li>
+        <li>Mira 4x: <strong>120</strong></li>
+        <li>AWM: <strong>100</strong></li>
+        <li>Olhar Livre: <strong>135</strong></li>
+      </ul>
+      <p>DPI: 480–520</p>
+      <span class="badge">AGRESSIVA</span>
+    </div>
+
+    <div class="card realme">
+      <h2>📱 Realme / Oppo / Vivo</h2>
+      <ul>
+        <li>Geral: <strong>150</strong></li>
+        <li>Red Dot: <strong>140</strong></li>
+        <li>Mira 2x: <strong>130</strong></li>
+        <li>Mira 4x: <strong>120</strong></li>
+        <li>AWM: <strong>100</strong></li>
+        <li>Olhar Livre: <strong>135</strong></li>
+      </ul>
+      <p>DPI: 480–520</p>
+      <span class="badge">RÁPIDA</span>
+    </div>
+
+    <div class="card infinix">
+      <h2>📱 Infinix / Tecno / Itel</h2>
+      <ul>
+        <li>Geral: <strong>135</strong></li>
+        <li>Red Dot: <strong>125</strong></li>
+        <li>Mira 2x: <strong>115</strong></li>
+        <li>Mira 4x: <strong>105</strong></li>
+        <li>AWM: <strong>85</strong></li>
+        <li>Olhar Livre: <strong>120</strong></li>
+      </ul>
+      <p>DPI: 420–460</p>
+      <span class="badge">SUAVE</span>
+    </div>
+
+    <div class="card iphone">
+      <h2>📱 iPhone (todos)</h2>
+      <ul>
+        <li>Geral: <strong>120</strong></li>
+        <li>Red Dot: <strong>110</strong></li>
+        <li>Mira 2x: <strong>100</strong></li>
+        <li>Mira 4x: <strong>90</strong></li>
+        <li>AWM: <strong>80</strong></li>
+        <li>Olhar Livre: <strong>105</strong></li>
+      </ul>
+      <p>DPI: padrão iOS</p>
+      <span class="badge">PRECISA</span>
+    </div>
+
+    <div class="card universal">
+      <h2>🌍 Sensibilidade Universal</h2>
+      <ul>
+        <li>Geral: <strong>140</strong></li>
+        <li>Red Dot: <strong>130</strong></li>
+        <li>Mira 2x: <strong>120</strong></li>
+        <li>Mira 4x: <strong>110</strong></li>
+        <li>AWM: <strong>95</strong></li>
+        <li>Olhar Livre: <strong>125</strong></li>
+      </ul>
+      <p>DPI: 450–480</p>
+      <span class="badge">QUALQUER CELULAR</span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  ❌ Sem hack ou xit • ✅ Apenas configurações permitidas<br>
+  © 2025 — HS Sentido FF v0.2
+</footer>
+
+<script>
+function filter(){
+  const v=document.getElementById('brand').value;
+  document.querySelectorAll('.card').forEach(c=>{
+    if(v==='all') c.style.display='block';
+    else c.style.display=c.classList.contains(v)?'block':'none';
+  });
+}
+</script>
+</body>
+          </html>
+          
